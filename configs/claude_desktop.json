@@ -1,0 +1,12 @@
+{
+  "_doc": "Drop into ~/Library/Application Support/Claude/claude_desktop_config.json — merge under mcpServers.",
+  "mcpServers": {
+    "fal-video": {
+      "command": "node",
+      "args": ["/Users/manuelcadena/chatita-local/mcp-servers/fal-video-mcp/index.js"],
+      "env": {
+        "FAL_KEY": "REPLACE_WITH_YOUR_FAL_KEY"
+      }
+    }
+  }
+}

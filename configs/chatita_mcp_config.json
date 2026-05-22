@@ -1,0 +1,10 @@
+{
+  "_doc": "Add this entry to /Users/manuelcadena/chatita-local/mcp_config.json under mcpServers.",
+  "fal-video": {
+    "command": "node",
+    "args": ["/Users/manuelcadena/chatita-local/mcp-servers/fal-video-mcp/index.js"],
+    "env": {
+      "FAL_KEY": "${FAL_API_KEY}"
+    }
+  }
+}

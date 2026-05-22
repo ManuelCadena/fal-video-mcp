@@ -1,0 +1,24 @@
+{
+  "name": "fal-video-mcp",
+  "version": "1.0.0",
+  "description": "Model Context Protocol server for fal.ai video generation. Smart routing across Seedance 2.0, Veo 3.1, Sora 2, Kling. Compatible with Claude Desktop, Perplexity Pro, Chatita, AION.",
+  "type": "module",
+  "main": "index.js",
+  "bin": {
+    "fal-video-mcp": "./index.js"
+  },
+  "scripts": {
+    "start": "node index.js",
+    "check": "node --check index.js && node --check lib/models.js && node --check lib/fal-client.js && node --check lib/router.js",
+    "test:list": "node test-list-tools.js"
+  },
+  "author": "Manuel Cadena",
+  "license": "MIT",
+  "engines": { "node": ">=20" },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.4",
+    "axios": "^1.7.9",
+    "dotenv": "^16.4.7",
+    "mime-types": "^2.1.35"
+  }
+}
